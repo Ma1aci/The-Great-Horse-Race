@@ -79,19 +79,19 @@ Twitch may change its authentication or chat requirements. If the connection sto
 
 ### Main Menu
 
-![Main Menu](./screenshots/main-screen.png)
+![Main Menu](.screenshots/main-screen.png)
 
 ### Live Horse Race
 
-![Live Horse Race](./screenshots/live-Horse-Race.png)
+![Live Horse Race](.screenshots/live-Horse-Race.png)
 
 ### Race Results
 
-![Race Results](./screenshots/race-results.png)
+![Race Results](/screenshots/race-results.png)
 
 ### Twitch Integration
 
-![Twitch Integration](./screenshots/twitch-integration.png)
+![Twitch Integration](/screenshots/twitch-integration.png)
 
 ## Project structure
 
