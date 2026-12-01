@@ -31,15 +31,15 @@ The Great Horse Race is a desktop horse-racing game with animated horse-and-jock
 1. Download this repository (GitHub's **Code → Download ZIP**) and extract it.
 2. Install the runtime dependency:
 
-   ```bat
-   py -3 -m pip install -r requirements.txt
-   ```
+    ````bat
+    py -3 -m pip install -r requirements.txt
+    ````
 
 3. Double-click `RUN_GAME.bat`, or launch from a terminal:
 
-   ```bat
-   py -3 horse_race.py
-   ```
+    ````bat
+    py -3 horse_race.py
+    ````
 
 If the `py` launcher is unavailable, use `python` instead.
 
@@ -75,29 +75,50 @@ The game can connect to Twitch chat and add viewers who send `!join` while a rac
 
 Twitch may change its authentication or chat requirements. If the connection stops working, check the current Twitch documentation and create a token with the permissions the game requests.
 
+## Screenshots
+
+### Main Menu
+
+![Main Menu](.screenshots/main-screen.png)
+
+### Live Horse Race
+
+![Live Horse Race](.screenshots/live-Horse-Race.png)
+
+### Race Results
+
+![Race Results](/screenshots/race-results.png)
+
+### Twitch Integration
+
+![Twitch Integration](/screenshots/twitch-integration.png)
+
 ## Project structure
 
-```text
-The-Great-Horse-Race/
-├── assets/
-│   ├── sounds/
-│   ├── horse_jockey_sprites.png
-│   ├── horse_head_icon.png
-│   ├── top_reference.png
-│   ├── bottom_reference.png
-│   └── interface artwork
-├── horse_race.py
-├── RUN_GAME.bat
-├── build.bat
-├── make_icon.py
-├── derby_icon.png
-├── derby_icon.ico
-├── requirements.txt
-├── requirements-build.txt
-├── The Great Horse Race.spec
-├── .gitignore
-└── README.md
-```
+    The-Great-Horse-Race/
+    ├── assets/
+    │   ├── sounds/
+    │   ├── horse_jockey_sprites.png
+    │   ├── horse_head_icon.png
+    │   ├── top_reference.png
+    │   ├── bottom_reference.png
+    │   └── interface artwork
+    ├── screenshots/
+    │   ├── main-screen.png
+    │   ├── live-Horse-Race.png
+    │   ├── race-results.png
+    │   └── twitch-integration.png
+    ├── horse_race.py
+    ├── RUN_GAME.bat
+    ├── build.bat
+    ├── make_icon.py
+    ├── derby_icon.png
+    ├── derby_icon.ico
+    ├── requirements.txt
+    ├── requirements-build.txt
+    ├── The Great Horse Race.spec
+    ├── .gitignore
+    └── README.md
 
 ## Dependencies
 
@@ -118,17 +139,3 @@ Install runtime dependencies with `requirements.txt`. The build script installs 
 No open-source license is included in this repository. Unless the project owner adds a license, standard copyright law applies and others do not automatically receive permission to reuse, modify, or redistribute the code or artwork.
 
 Before publishing, make sure you have the rights or permission to distribute every included image, sound, font, and other asset.
-
-## Screenshots
-
-### Main Menu
-![Main Menu](screenshots/main-screen.png)
-
-### Live Horse Race
-![Live Race](screenshots/live-race.png)
-
-### Race Results
-![Race Results](screenshots/race-results.png)
-
-### Twitch Integration
-![Twitch Integration](screenshots/twitch-integration.png)
