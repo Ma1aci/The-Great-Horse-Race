@@ -118,3 +118,17 @@ Install runtime dependencies with `requirements.txt`. The build script installs 
 No open-source license is included in this repository. Unless the project owner adds a license, standard copyright law applies and others do not automatically receive permission to reuse, modify, or redistribute the code or artwork.
 
 Before publishing, make sure you have the rights or permission to distribute every included image, sound, font, and other asset.
+
+## Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-screen.png)
+
+### Live Horse Race
+![Live Race](screenshots/live-race.png)
+
+### Race Results
+![Race Results](screenshots/race-results.png)
+
+### Twitch Integration
+![Twitch Integration](screenshots/twitch-integration.png)
