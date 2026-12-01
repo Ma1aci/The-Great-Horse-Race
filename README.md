@@ -75,24 +75,6 @@ The game can connect to Twitch chat and add viewers who send `!join` while a rac
 
 Twitch may change its authentication or chat requirements. If the connection stops working, check the current Twitch documentation and create a token with the permissions the game requests.
 
-## Screenshots
-
-### Main Menu
-
-![Main Menu](.screenshots/main-screen.png)
-
-### Live Horse Race
-
-![Live Horse Race](.screenshots/live-Horse-Race.png)
-
-### Race Results
-
-![Race Results](/screenshots/race-results.png)
-
-### Twitch Integration
-
-![Twitch Integration](/screenshots/twitch-integration.png)
-
 ## Project structure
 
     The-Great-Horse-Race/
