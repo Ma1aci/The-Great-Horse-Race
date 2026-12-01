@@ -1,0 +1,33 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging and build output
+build/
+dist/
+*.spec.bak
+*.manifest
+
+# Test, coverage, and editor files
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local game / Twitch settings and secrets
+.the_great_horse_race_twitch.json
+.env
+.env.*
+*.token
+*.secret
