@@ -125,7 +125,7 @@ Before publishing, make sure you have the rights or permission to distribute eve
 ![Main Menu](screenshots/main-screen.png)
 
 ### Live Horse Race
-![Live Race](screenshots/live-race.png)
+![Live Race](screenshots/live-horse-race.png)
 
 ### Race Results
 ![Race Results](screenshots/race-results.png)
